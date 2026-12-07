@@ -1,0 +1,10 @@
+.git
+.gitignore
+.env
+/app
+node_modules
+public/hot
+bootstrap/ssr
+storage/framework/air
+storage/framework/air-queue
+*.log
