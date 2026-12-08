@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 
+import { AppLayout } from '../layouts/AppLayout';
 import laravel from '../../images/laravel.svg';
 import sky from '../../images/sky.webp';
 
@@ -11,8 +12,8 @@ const docs = 'https://laravel.com/go/docs';
 
 export default function Welcome({ laravelVersion }: Props) {
     return (
-        <>
-            <div className="relative flex min-h-screen flex-col items-center justify-center overflow-hidden bg-white text-[#706f6c]">
+        <AppLayout transparentHeader>
+            <div className="relative -mt-16 flex min-h-screen flex-col items-center justify-center overflow-hidden bg-white text-[#706f6c]">
                 <Terrain />
 
                 <footer className="absolute inset-x-0 bottom-6 flex items-center justify-center gap-4">
@@ -25,13 +26,14 @@ export default function Welcome({ laravelVersion }: Props) {
                     <a
                         href={docs}
                         target="_blank"
-                        className="font-medium text-zinc-450 underline decoration-zinc-500/30 underline-offset-4 transition hover:decoration-zinc-500 text-[11px]"
+                        rel="noreferrer"
+                        className="text-[11px] font-medium text-zinc-450 underline decoration-zinc-500/30 underline-offset-4 transition hover:decoration-zinc-500"
                     >
                         Documentation
                     </a>
                 </footer>
             </div>
-        </>
+        </AppLayout>
     );
 }
 
